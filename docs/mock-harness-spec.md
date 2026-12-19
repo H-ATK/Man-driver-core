@@ -1,7 +1,7 @@
 # Driver Core Mock / 测试 Harness 规格（D1 草案）
 
 > 仓库：`Man-driver-core`（本地 `驱动核心库`）；状态：**设计草案，未实现**；2026-12-19。
-> 依据：`driver-core-contract.md`、`C:\Users\20823\Desktop\驱动库-开发规划清单.md`、D72/GL-08/Gate-L；不写代码前先定夹具语义。
+> 依据：`driver-core-contract.md`、`C:\Users\20823\Desktop\驱动核心库\docs\驱动库-开发规划清单.md`、D72/GL-08/Gate-L；不写代码前先定夹具语义。
 > 目标：让驱动在**无真实硬件**时也能确定性测试初始化、寄存器、IRQ、DMA、错误/超时、移除/回滚，并作为后续 CI/板级测试的基础。
 
 ## 1. 目标

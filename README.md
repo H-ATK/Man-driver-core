@@ -1,5 +1,7 @@
 # Man-driver-core
 
+> **📢 2026-12-19 规划清单已入项目仓**：四仓总规划在 `docs\驱动库-开发规划清单.md`；旧 Desktop 根路径、`workspace/design/driver` 镜像已失效。完整迁移表见 `Man语言开发\AGENTS.md` 顶部公告。
+
 Man 语言的**驱动核心库**：HAL/驱动框架/抽象与测试 harness；无具体硬件。
 
 - 四个驱动库（2026-12-19 用户决定直接拆）：
@@ -11,7 +13,7 @@ Man 语言的**驱动核心库**：HAL/驱动框架/抽象与测试 harness；�
 - **无 UI**：不依赖任何 UI 库（`Man-ui-application`/`Man-ui-pure-system`/`Man-ui-embedded`）；应用不直接使用驱动；库模式不生成 driver；BSP 不在驱动库。
 - 不用 Rust/TS/WebView 作为产品实现；驱动与核心用 Man；C/asm 只在 BSP/启动/底层边界最小使用。
 - Gate-L **未过**：当前只有 README/AGENTS 与边界，**不写实现**；实现随 Gate-L 驱动原语、GL-08/PlatformSpec、driver 模式与目标/BSP 支持推进。
-- 详细规划：`C:\Users\20823\Desktop\驱动库-开发规划清单.md`（四仓包结构/接口/测试/阶段验收；镜像 `workspace/design/driver/`）。
+- 详细规划：`C:\Users\20823\Desktop\驱动核心库\docs\驱动库-开发规划清单.md`（四仓包结构/接口/测试/阶段验收；已入驱动核心库 docs；旧 workspace 镜像已取消）。
 - D1 契约：`docs/driver-core-contract.md`（接口/资源/安全/绑定草案）；mock 规格：`docs/mock-harness-spec.md`（mock/失败注入/测试夹具；未实现/未冻结 ABI）。
-- 设计依据：`C:\Users\20823\Desktop\Man编辑器设计文档\26-项目中心与五种开发模式.md`（26.4.4/26.8.2/26.8.8）、22 章 ED-49/ED-51、`Pure系统设计文档`（驱动宿主/系统边界）、`Man语言设计文档`（驱动原语/PlatformSpec）。
+- 设计依据：`C:\Users\20823\Desktop\Man编辑器开发\设计文档\26-项目中心与五种开发模式.md`（26.4.4/26.8.2/26.8.8）、22 章 ED-49/ED-51、`Pure系统开发\设计文档`（驱动宿主/系统边界）、`Man语言开发\设计文档`（驱动原语/PlatformSpec）。
 - 本机：GitHub `H-ATK/Man-driver-core`，SSH 别名 `gh-man-driver-core`，本地 `C:\Users\20823\Desktop\驱动核心库`；开工读 `AGENTS.md`。
